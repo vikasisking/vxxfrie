@@ -302,7 +302,7 @@ async def send_number_message(query, data, country_id, carrier_id, changed=False
     keyboard = [
         [
             InlineKeyboardButton("📩 View OTP", url="https://t.me/+ZzVljRrgUvMzNDc1"),
-            InlineKeyboardButton("📢 Main Channel", url="https://t.me/+acyLZ2Nq-W9jNWE1")
+            InlineKeyboardButton("📢 Main Channel", url="https://t.me/+wSedu9H23tgzMGRl")
         ],
         [
             InlineKeyboardButton("🔄 Change Number", callback_data="change_number")
